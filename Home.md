@@ -5,6 +5,7 @@ Welcome to the **later** wiki!
 - We follow [this commit guide](https://cbea.ms/git-commit/);
 - We have all the tickets in this repo;
 - GitHub actions are used for CI/CD pipelines;
+- For branch names, we're using [this tool](https://branch-name-generator.sbyte.dev).
 
 ### Project
 This project is created using [clean architecture](https://github.com/nivisi/later/wiki/Clean-Architecture-Implementation).
