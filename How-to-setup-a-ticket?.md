@@ -1,0 +1,1 @@
+Please use [this article](https://github.com/nivisi/LeafyLauncher/wiki/Contribution-Guidelines#issues) as a reference.
