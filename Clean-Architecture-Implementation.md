@@ -2,7 +2,7 @@
 
 The main flow is:
 
-Pages <-> BLoCs <-> Use Cases <-> Repositories <-> Data Sources
+Pages <—> BLoCs <—> Use Cases <—> Repositories <—> Data Sources
 
 ## Layers
 
